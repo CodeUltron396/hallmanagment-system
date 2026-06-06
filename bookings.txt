@@ -1,0 +1,6 @@
+B01,John,MainHall,2026-03-20,10,14,4,800
+B02,Ram,ConferenceHall,2026-03-22,12,15,3,450
+B03,Mary,BanquetHall,2026-03-25,09,12,3,900
+B04,Mary,BanquetHall,2026-03-26,09,12,3,900
+B05,Mary,BanquetHall,2026-03-27,09,12,3,900
+B06,Mary,BanquetHall,2026-03-28,09,12,3,900

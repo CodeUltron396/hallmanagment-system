@@ -1,0 +1,6 @@
+S01,Ram,ram@email.com
+S02,mike,mike@gmail.com
+S03,b,b@gmail.com
+S04,hari222,hari@gmail.com
+S05,haruko,haruko@gmail.com
+S06,marii,11223
